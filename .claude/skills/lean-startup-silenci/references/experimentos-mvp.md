@@ -7,6 +7,7 @@ Catálogo de formas baratas de probar una hipótesis **antes de construir**. Los
 3. [Tamaños de muestra y lectura de resultados](#3-tamaños-de-muestra-y-lectura-de-resultados)
 4. [Ejemplos de experimentos para Silenci](#4-ejemplos-de-experimentos-para-silenci)
 5. [Precauciones](#5-precauciones)
+6. [Guion de entrevista a anfitriones](#6-guion-de-entrevista-a-anfitriones)
 
 ## 1. Cómo elegir el MVP
 
@@ -57,4 +58,20 @@ Regla: si el experimento exige meses de ingeniería antes de dar datos, **no es 
 - **Honestidad con clientes**: no vendas algo que no puedes prestar; en preventas, explica qué es un piloto y devuelve el dinero si no se presta.
 - **Datos personales (RGPD)**: pide solo lo necesario, informa de para qué y evita guardar datos sensibles sin necesidad; consulta a un profesional si dudas.
 - **Seguridad y responsabilidad**: en eventos y alojamientos pueden aplicar normas de consumo, seguros o licencias; antes de ofrecerlos al público, revisa con un profesional.
+- **Sesgo propio**: las actividades de los socios (sus propios eventos o negocios) **no cuentan como validación**; son un caso conocido y, además, pueden ser operaciones vinculadas con condiciones de mercado y aprobación del otro socio según el pacto. Tampoco entrevistes solo a conocidos: mezcla con contactos fríos.
 - **Marca**: hasta que la marca esté registrada, evita inversiones fuertes en identidad visual y publicidad con el nombre.
+
+## 6. Guion de entrevista a anfitriones
+
+Plantilla de 45 minutos con **preguntas sobre el pasado** (qué hicieron), no sobre intenciones. Termina siempre con una **petición de compromiso** y anota la respuesta literal.
+1. Cuéntame tu último evento: fecha, plazas, cuántas se vendieron, cómo se enteró la gente.
+2. ¿Qué haces hoy para llenar un evento? ¿Qué canales y cuánto tiempo por evento?
+3. ¿Qué parte te cuesta más: promoción, reservas, pagos, cancelaciones, comunicación?
+4. ¿Te han quedado plazas sin vender? ¿Qué pasó y qué te costó?
+5. ¿Qué herramientas usas y cuánto pagas por ellas?
+6. ¿Has probado alguna plataforma de reservas o eventos? ¿Qué te gustó y qué no?
+7. (Sondeo) ¿Cómo preferirías pagar si te trajera reservas: comisión, cuota u otra?
+8. (Sondeo) ¿Quién te trae a la mayoría de tus asistentes?
+9. **Petición**: "¿Nos envías en los próximos 14 días los datos de tu próximo evento (fecha, aforo, precio, descripción) para publicarlo en el piloto?"
+
+Mide el **compromiso** (envía los datos), no el entusiasmo. Ejemplo completo en `silenci-lean/02-experimentos.md` (EXP-001) si existe.

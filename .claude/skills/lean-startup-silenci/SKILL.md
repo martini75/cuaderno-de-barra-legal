@@ -68,6 +68,7 @@ Alinea la gestión con el pacto de socios (borrador final acordado, diciembre de
 - **Umbral antes que resultado.** Define qué cuenta como éxito antes de mirar los datos, para no justificar a posteriori.
 - **Muestra honesta.** Con pocos datos, di que son indicios y no pruebas; no apliques estadística a n minúsculos.
 - **Un motor de crecimiento cada vez** (boca a boca, viral, de pago), y un lado del mercado cada vez cuando hay que elegir dónde empezar.
+- **No cuentes la actividad propia de los socios como validación** (sus eventos o negocios previos): hay sesgo y puede ser una operación vinculada que exige condiciones de mercado y aprobación del otro socio.
 - **Lotes pequeños.** Lanzar un cambio pequeño y medirlo vale más que un gran lanzamiento.
 - **Distingue lo que viene del libro de lo que es práctica común de marketplaces.** Las métricas de liquidez, take rate, etc. son complementos; dilo.
 - **No es asesoramiento legal, fiscal ni financiero.** Señala cuándo hace falta un profesional.
